@@ -1,0 +1,8 @@
+{
+  "name": "my-codemod-workspace",
+  "private": true,
+  "description": "Monorepo workspace for codemods",
+  "workspaces": [
+    "codemods/*"
+  ]
+}
