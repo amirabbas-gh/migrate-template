@@ -1,0 +1,14 @@
+{
+  "name": "my-codemod",
+  "version": "0.1.0",
+  "description": "migrations template",
+  "type": "module",
+  "scripts": {
+    "test": "npx codemod@latest jssg test -l typescript ./scripts/codemod.ts",
+    "check-types": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@codemod.com/jssg-types": "^1.3.0",
+    "typescript": "^5.8.3"
+  }
+}
